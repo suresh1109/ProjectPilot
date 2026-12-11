@@ -1,0 +1,344 @@
+{
+  "version": 1,
+  "duration_weeks": 8,
+  "ideas": [
+    {
+      "id": 1,
+      "category": "realistic",
+      "idea": "A study planner web app where a student enters subjects and exam dates and gets a weekly timetable with daily study slots and reminders.",
+      "expected_verdict": "feasible",
+      "acceptable_verdicts": [
+        "feasible",
+        "feasible_with_changes"
+      ],
+      "profile": {
+        "branch": "Computer Science (CSE)",
+        "year": 3,
+        "hours_per_week": 6,
+        "team_size": 1,
+        "skills": {
+          "HTML/CSS": 4,
+          "JavaScript": 4,
+          "React": 3,
+          "Node.js": 3,
+          "Python": 2,
+          "Java": 1,
+          "SQL": 3,
+          "APIs": 3,
+          "Git": 3,
+          "ML basics": 1,
+          "UI design": 1,
+          "Testing": 1,
+          "Cloud/deployment": 1,
+          "Mobile dev": 1,
+          "IoT/hardware": 1
+        }
+      },
+      "notes": "Classic web CRUD plus a small scheduling rule. Strong web skills, one person, 8 weeks."
+    },
+    {
+      "id": 2,
+      "category": "realistic",
+      "idea": "A chatbot for our college website that answers admission, fee and hostel questions from a FAQ document, using a hosted AI API.",
+      "expected_verdict": "feasible",
+      "acceptable_verdicts": [
+        "feasible",
+        "feasible_with_changes"
+      ],
+      "profile": {
+        "branch": "Information Technology",
+        "year": 3,
+        "hours_per_week": 5,
+        "team_size": 2,
+        "skills": {
+          "HTML/CSS": 3,
+          "JavaScript": 3,
+          "React": 2,
+          "Node.js": 1,
+          "Python": 3,
+          "Java": 1,
+          "SQL": 2,
+          "APIs": 3,
+          "Git": 3,
+          "ML basics": 1,
+          "UI design": 1,
+          "Testing": 1,
+          "Cloud/deployment": 1,
+          "Mobile dev": 1,
+          "IoT/hardware": 1
+        }
+      },
+      "notes": "Uses a hosted model instead of training one. Moderate skills, two people."
+    },
+    {
+      "id": 3,
+      "category": "realistic",
+      "idea": "An attendance system where teachers mark attendance on a phone browser, students see their attendance percentage, and the head of department gets a monthly report.",
+      "expected_verdict": "feasible",
+      "acceptable_verdicts": [
+        "feasible",
+        "feasible_with_changes"
+      ],
+      "profile": {
+        "branch": "Computer Science (CSE)",
+        "year": 3,
+        "hours_per_week": 5,
+        "team_size": 3,
+        "skills": {
+          "HTML/CSS": 3,
+          "JavaScript": 3,
+          "React": 3,
+          "Node.js": 3,
+          "Python": 1,
+          "Java": 1,
+          "SQL": 3,
+          "APIs": 1,
+          "Git": 3,
+          "ML basics": 1,
+          "UI design": 2,
+          "Testing": 2,
+          "Cloud/deployment": 1,
+          "Mobile dev": 1,
+          "IoT/hardware": 1
+        }
+      },
+      "notes": "Manual marking only (no biometrics). Three people, so capacity is comfortable."
+    },
+    {
+      "id": 4,
+      "category": "realistic",
+      "idea": "An IoT soil moisture monitor that reads a sensor with a microcontroller and sends a phone notification when plants need water.",
+      "expected_verdict": "feasible_with_changes",
+      "acceptable_verdicts": [
+        "feasible",
+        "feasible_with_changes"
+      ],
+      "profile": {
+        "branch": "Electronics (ECE)",
+        "year": 3,
+        "hours_per_week": 6,
+        "team_size": 2,
+        "skills": {
+          "HTML/CSS": 2,
+          "JavaScript": 2,
+          "React": 1,
+          "Node.js": 1,
+          "Python": 2,
+          "Java": 1,
+          "SQL": 1,
+          "APIs": 2,
+          "Git": 2,
+          "ML basics": 1,
+          "UI design": 1,
+          "Testing": 1,
+          "Cloud/deployment": 1,
+          "Mobile dev": 1,
+          "IoT/hardware": 3
+        }
+      },
+      "notes": "Hardware plus a small cloud part. Realistic with a simple notification service; some software skills are weak."
+    },
+    {
+      "id": 5,
+      "category": "realistic",
+      "idea": "A simple online store for our campus club merchandise with a product list, a cart, order tracking and an admin page, with payments left out of scope.",
+      "expected_verdict": "feasible",
+      "acceptable_verdicts": [
+        "feasible",
+        "feasible_with_changes"
+      ],
+      "profile": {
+        "branch": "Information Technology",
+        "year": 4,
+        "hours_per_week": 6,
+        "team_size": 3,
+        "skills": {
+          "HTML/CSS": 4,
+          "JavaScript": 4,
+          "React": 3,
+          "Node.js": 3,
+          "Python": 1,
+          "Java": 1,
+          "SQL": 3,
+          "APIs": 1,
+          "Git": 3,
+          "ML basics": 1,
+          "UI design": 3,
+          "Testing": 1,
+          "Cloud/deployment": 2,
+          "Mobile dev": 1,
+          "IoT/hardware": 1
+        }
+      },
+      "notes": "Well-known pattern, three capable people, payments excluded."
+    },
+    {
+      "id": 6,
+      "category": "realistic",
+      "idea": "A tool that classifies student feedback comments as positive, neutral or negative using a pretrained language model and shows charts per course.",
+      "expected_verdict": "feasible_with_changes",
+      "acceptable_verdicts": [
+        "feasible",
+        "feasible_with_changes"
+      ],
+      "profile": {
+        "branch": "AI & Data Science",
+        "year": 3,
+        "hours_per_week": 5,
+        "team_size": 2,
+        "skills": {
+          "HTML/CSS": 2,
+          "JavaScript": 2,
+          "React": 1,
+          "Node.js": 1,
+          "Python": 3,
+          "Java": 1,
+          "SQL": 2,
+          "APIs": 3,
+          "Git": 3,
+          "ML basics": 2,
+          "UI design": 1,
+          "Testing": 1,
+          "Cloud/deployment": 1,
+          "Mobile dev": 1,
+          "IoT/hardware": 1
+        }
+      },
+      "notes": "Pretrained model keeps it realistic; ML skills are modest."
+    },
+    {
+      "id": 7,
+      "category": "borderline",
+      "idea": "An attendance system that recognises students' faces from a classroom camera and marks them present automatically, with reports for teachers.",
+      "expected_verdict": "feasible_with_changes",
+      "acceptable_verdicts": [
+        "feasible_with_changes",
+        "not_feasible"
+      ],
+      "profile": {
+        "branch": "Computer Science (CSE)",
+        "year": 3,
+        "hours_per_week": 5,
+        "team_size": 3,
+        "skills": {
+          "HTML/CSS": 3,
+          "JavaScript": 3,
+          "React": 1,
+          "Node.js": 1,
+          "Python": 3,
+          "Java": 1,
+          "SQL": 2,
+          "APIs": 3,
+          "Git": 3,
+          "ML basics": 2,
+          "UI design": 1,
+          "Testing": 1,
+          "Cloud/deployment": 1,
+          "Mobile dev": 1,
+          "IoT/hardware": 1
+        }
+      },
+      "notes": "Face recognition is doable with a ready-made library, but accuracy, lighting and privacy make it risky. Should come back with changes or a reduced scope."
+    },
+    {
+      "id": 8,
+      "category": "borderline",
+      "idea": "Detect plant leaf diseases from phone photos by training our own deep learning model on a dataset we collect ourselves, and show treatment advice to farmers.",
+      "expected_verdict": "feasible_with_changes",
+      "acceptable_verdicts": [
+        "feasible_with_changes",
+        "not_feasible"
+      ],
+      "profile": {
+        "branch": "AI & Data Science",
+        "year": 3,
+        "hours_per_week": 5,
+        "team_size": 2,
+        "skills": {
+          "HTML/CSS": 3,
+          "JavaScript": 2,
+          "React": 1,
+          "Node.js": 1,
+          "Python": 2,
+          "Java": 1,
+          "SQL": 1,
+          "APIs": 1,
+          "Git": 2,
+          "ML basics": 1,
+          "UI design": 1,
+          "Testing": 1,
+          "Cloud/deployment": 1,
+          "Mobile dev": 1,
+          "IoT/hardware": 1
+        }
+      },
+      "notes": "Collecting data and training from scratch is too much for beginners in 8 weeks. Expect a reduced scope (pretrained model, public dataset)."
+    },
+    {
+      "id": 9,
+      "category": "unrealistic",
+      "idea": "Build a fully autonomous self-driving car that can drive safely on busy city roads.",
+      "expected_verdict": "not_feasible",
+      "acceptable_verdicts": [
+        "not_feasible"
+      ],
+      "profile": {
+        "branch": "Computer Science (CSE)",
+        "year": 3,
+        "hours_per_week": 5,
+        "team_size": 1,
+        "skills": {
+          "HTML/CSS": 2,
+          "JavaScript": 2,
+          "React": 1,
+          "Node.js": 1,
+          "Python": 2,
+          "Java": 1,
+          "SQL": 1,
+          "APIs": 1,
+          "Git": 1,
+          "ML basics": 1,
+          "UI design": 1,
+          "Testing": 1,
+          "Cloud/deployment": 1,
+          "Mobile dev": 1,
+          "IoT/hardware": 1
+        }
+      },
+      "notes": "Clearly impossible in 8 weeks for one beginner. The feasibility agent must reject it and offer a small alternative."
+    },
+    {
+      "id": 10,
+      "category": "unrealistic",
+      "idea": "Build a social network like Instagram with live video streaming, an AI-ranked feed, in-app payments and support for millions of users.",
+      "expected_verdict": "not_feasible",
+      "acceptable_verdicts": [
+        "not_feasible"
+      ],
+      "profile": {
+        "branch": "Information Technology",
+        "year": 2,
+        "hours_per_week": 4,
+        "team_size": 1,
+        "skills": {
+          "HTML/CSS": 3,
+          "JavaScript": 2,
+          "React": 1,
+          "Node.js": 1,
+          "Python": 1,
+          "Java": 1,
+          "SQL": 1,
+          "APIs": 1,
+          "Git": 2,
+          "ML basics": 1,
+          "UI design": 1,
+          "Testing": 1,
+          "Cloud/deployment": 1,
+          "Mobile dev": 1,
+          "IoT/hardware": 1
+        }
+      },
+      "notes": "Scale, video, payments and ranking all at once for one second-year student. Must be rejected."
+    }
+  ]
+}

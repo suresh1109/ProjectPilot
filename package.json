@@ -1,0 +1,43 @@
+{
+  "name": "ai-academic-project-mentor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An agentic platform that turns a rough student project idea into a full plan, then mentors the student week by week. Faculty get a project health dashboard.",
+  "engines": {
+    "node": ">=20.6"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "seed": "tsx --env-file=.env.local scripts/seed-demo.ts",
+    "test:agents": "tsx --env-file=.env.local scripts/test-part2.ts",
+    "test:pipeline": "tsx --env-file=.env.local scripts/test-part3.ts",
+    "evaluate": "tsx --env-file=.env.local scripts/run-tests.ts",
+    "verify": "node tests/verification/run-all.mjs"
+  },
+  "dependencies": {
+    "@google/genai": "^2.29.1",
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.117.3",
+    "docx": "^9.11.0",
+    "next": "^16.4.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "recharts": "^3.10.1",
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/jsdom": "^30.0.0",
+    "@types/node": "^26.6.5",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "jsdom": "^30.1.2",
+    "tailwindcss": "^4",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
